@@ -24,7 +24,9 @@ I enjoy building reliable, reproducible tooling that turns manual security workf
 - **LinkedIn:** [linkedin.com/in/pablo-schmeiser-691630208](https://www.linkedin.com/in/pablo-schmeiser)
 - **Web:** [pablo-schmeiser.de](https://pablo-schmeiser.de)
 
+---
 
+#### Statistics
 <!--START_SECTION:waka-->
 
 ```rust
