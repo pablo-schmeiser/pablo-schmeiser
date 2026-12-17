@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="198" viewBox="0 0 420 198" role="img" aria-label="Languages I wrote">
+<style>
+text { font: 13px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #1f2328 }
+.title { font-size: 16px; font-weight: 600 }
+.card { fill: #ffffff; stroke: #d0d7de }
+@media (prefers-color-scheme: dark) { text { fill: #e6edf3 } .card { fill: #0d1117; stroke: #30363d } }
+</style>
+<rect class="card" x="0.5" y="0.5" width="419" height="197" rx="6"/>
+<text class="title" x="20" y="30">Languages I wrote</text>
+<rect x="20.00" y="48" width="127.11" height="10" fill="#3572A5"/>
+<rect x="147.11" y="48" width="86.03" height="10" fill="#f1e05a"/>
+<rect x="233.14" y="48" width="51.95" height="10" fill="#3178c6"/>
+<rect x="285.10" y="48" width="27.92" height="10" fill="#b07219"/>
+<rect x="313.02" y="48" width="16.87" height="10" fill="#e34c26"/>
+<rect x="329.89" y="48" width="12.71" height="10" fill="#f34b7d"/>
+<rect x="342.60" y="48" width="12.34" height="10" fill="#663399"/>
+<rect x="354.94" y="48" width="11.78" height="10" fill="#00ADD8"/>
+<rect x="366.72" y="48" width="33.28" height="10" fill="#8b949e"/>
+<circle cx="25" cy="78" r="5" fill="#3572A5"/><text x="37" y="82">Python 33.5%</text>
+<circle cx="220" cy="78" r="5" fill="#f1e05a"/><text x="232" y="82">JavaScript 22.6%</text>
+<circle cx="25" cy="102" r="5" fill="#3178c6"/><text x="37" y="106">TypeScript 13.7%</text>
+<circle cx="220" cy="102" r="5" fill="#b07219"/><text x="232" y="106">Java 7.3%</text>
+<circle cx="25" cy="126" r="5" fill="#e34c26"/><text x="37" y="130">HTML 4.4%</text>
+<circle cx="220" cy="126" r="5" fill="#f34b7d"/><text x="232" y="130">C++ 3.3%</text>
+<circle cx="25" cy="150" r="5" fill="#663399"/><text x="37" y="154">CSS 3.2%</text>
+<circle cx="220" cy="150" r="5" fill="#00ADD8"/><text x="232" y="154">Go 3.1%</text>
+<circle cx="25" cy="174" r="5" fill="#8b949e"/><text x="37" y="178">Other 8.8%</text>
+</svg>
