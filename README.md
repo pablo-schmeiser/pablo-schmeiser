@@ -36,12 +36,8 @@ I enjoy building reliable, reproducible tooling that turns manual security workf
     <img height="200" align="center" src="https://github-stats-extended.vercel.app/api?username=pablo-schmeiser&show_icons=true&include_all_commits=true&theme=light_github" />
   </picture>
 </a>
-<a href="https://github-stats-extended.vercel.app/api/top-langs?username=pablo-schmeiser">
+<a href="https://github.com/pablo-schmeiser/truelangs">
   <picture>
-    <source
-      srcset="https://github-stats-extended.vercel.app/api/top-langs?username=pablo-schmeiser&layout=compact&langs_count=4&theme=light_github&langs_count=10&hide=TeX&exclude_repo=Scholarizer-Mirror"
-      media="(prefers-color-scheme: light)"
-    />
-    <img height="200" align="center" src="https://github-stats-extended.vercel.app/api/top-langs?username=pablo-schmeiser&layout=compact&langs_count=4&theme=light_github&langs_count=10&hide=TeX&exclude_repo=Scholarizer-Mirror" />
+    <img src="./languages.svg" alt="Languages I wrote" height="200" align=center>
   </picture>
 </a>
