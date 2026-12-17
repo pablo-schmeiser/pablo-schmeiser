@@ -51,4 +51,4 @@ C                  31 hrs 21 mins        >------------------------   05.16 %
   <img src ="https://raw.githubusercontent.com/pablo-schmeiser/github-stats/master/generated/languages.svg#gh-light-mode-only"/>
 </p>
 
-<!-- [<img src="https://github-profile-trophy.vercel.app/?username=pablo-schmeiser&row=2&column=3" />](https://github.com/ryo-ma/github-profile-trophy) -->
+<!-- [<img src="https://github-stats-extended.vercel.app/api/?username=pablo-schmeiser&row=2&column=3" />](https://github.com/pablo-schmeiser/pablo-schmeiser) -->
