@@ -27,28 +27,21 @@ I enjoy building reliable, reproducible tooling that turns manual security workf
 ---
 
 #### Statistics
-<!--START_SECTION:waka-->
-
-```rust
-From: 09 April 2024 - To: 30 October 2026
-
-Total Time: 597 hrs 10 mins
-
-TeX                260 hrs 48 mins       >>>>>>>>>>>--------------   42.89 %
-Python             67 hrs 25 mins        >>>----------------------   11.09 %
-Rust               35 hrs 52 mins        >------------------------   05.90 %
-Markdown           35 hrs 47 mins        >------------------------   05.89 %
-C                  31 hrs 21 mins        >------------------------   05.16 %
-```
-
-<!--END_SECTION:waka-->
-
-<p float="left">
-  <img src ="https://raw.githubusercontent.com/pablo-schmeiser/github-stats/master/generated/overview.svg#gh-dark-mode-only"/>
-  <img src ="https://raw.githubusercontent.com/pablo-schmeiser/github-stats/master/generated/overview.svg#gh-light-mode-only"/>
-
-  <img src ="https://raw.githubusercontent.com/pablo-schmeiser/github-stats/master/generated/languages.svg#gh-dark-mode-only"/>
-  <img src ="https://raw.githubusercontent.com/pablo-schmeiser/github-stats/master/generated/languages.svg#gh-light-mode-only"/>
-</p>
-
-<!-- [<img src="https://github-stats-extended.vercel.app/api/?username=pablo-schmeiser&row=2&column=3" />](https://github.com/pablo-schmeiser/pablo-schmeiser) -->
+<a href="https://github-stats-extended.vercel.app/api?username=pablo-schmeiser">
+  <picture>
+    <source
+      srcset="https://github-stats-extended.vercel.app/api?username=pablo-schmeiser&show_icons=true&include_all_commits=true&theme=light_github"
+      media="(prefers-color-scheme: light)"
+    />
+    <img height="200" align="center" src="https://github-stats-extended.vercel.app/api?username=pablo-schmeiser&show_icons=true&include_all_commits=true&theme=light_github" />
+  </picture>
+</a>
+<a href="https://github-stats-extended.vercel.app/api/top-langs?username=pablo-schmeiser">
+  <picture>
+    <source
+      srcset="https://github-stats-extended.vercel.app/api/top-langs?username=pablo-schmeiser&layout=compact&langs_count=4&theme=light_github&langs_count=10&hide=TeX&exclude_repo=Scholarizer-Mirror"
+      media="(prefers-color-scheme: light)"
+    />
+    <img height="200" align="center" src="https://github-stats-extended.vercel.app/api/top-langs?username=pablo-schmeiser&layout=compact&langs_count=4&theme=light_github&langs_count=10&hide=TeX&exclude_repo=Scholarizer-Mirror" />
+  </picture>
+</a>
