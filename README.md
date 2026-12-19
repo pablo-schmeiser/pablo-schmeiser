@@ -33,11 +33,11 @@ I enjoy building reliable, reproducible tooling that turns manual security workf
       srcset="https://github-stats-extended.vercel.app/api?username=pablo-schmeiser&show_icons=true&include_all_commits=true&theme=light_github"
       media="(prefers-color-scheme: light)"
     />
-    <img height="180" align="center" src="https://github-stats-extended.vercel.app/api?username=pablo-schmeiser&show_icons=true&include_all_commits=true&theme=light_github" />
+    <img height="200" align="center" src="https://github-stats-extended.vercel.app/api?username=pablo-schmeiser&show_icons=true&include_all_commits=true&theme=light_github" />
   </picture>
 </a>
 <a href="https://github.com/pablo-schmeiser/truelangs">
   <picture>
-    <img src="./languages.svg" alt="Languages I wrote" height="180" align=center>
+    <img src="./languages.svg" alt="Languages I wrote" height="200" align=center>
   </picture>
 </a>
