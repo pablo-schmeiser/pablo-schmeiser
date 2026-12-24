@@ -16,6 +16,7 @@ jobs:
           exclude_languages: TeX
           exclude_repos: Scholarizer-Mirror
           top: 9
+          title: Languages I use
           
       - name: Commit the card
         run: |
