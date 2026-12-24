@@ -15,6 +15,8 @@ jobs:
           token: ${{ secrets.STATS_TOKEN }}
           exclude_languages: TeX
           exclude_repos: Scholarizer-Mirror
+          top: 9
+          
       - name: Commit the card
         run: |
           git config user.name "github-actions[bot]"
